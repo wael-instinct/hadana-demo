@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حضانة — نظام إدارة الحضانات · عرض حي</title>
+<meta name="description" content="نظام إدارة حضانات: أطفال وفصول عمرية، حضور، تقرير يومي لكل طفل بصفحة خاصة لولي الأمر، مدفوعات وتقارير. عرض حي ببيانات تجريبية.">
+<style>
+  :root{--brand:#0f766e;--brand-soft:#e6f4f2;--ink:#0b1220;--muted:#5b6675;--line:#e3e8ec;--bg:#f7f8fa;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Cairo','Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{padding:26px 0 8px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .dot{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:20px;
+    background:linear-gradient(140deg,#14b8a6,#0f766e)}
+  .brand b{font-size:19px;display:block;line-height:1.3}
+  .brand span{font-size:12.5px;color:var(--muted)}
+  .hero{padding:34px 0 10px}
+  .kicker{display:inline-block;font-size:13px;color:var(--brand);background:var(--brand-soft);border:1px solid #cfe9e5;
+    padding:5px 13px;border-radius:999px;margin-bottom:16px}
+  h1{font-size:40px;line-height:1.25;letter-spacing:-.5px;margin-bottom:14px}
+  .lead{font-size:17px;color:var(--muted);max-width:660px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;align-items:center}
+  .btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:13px 26px;border-radius:11px;
+    font-weight:700;font-size:16px;box-shadow:0 10px 24px -14px rgba(15,118,110,.9)}
+  .btn:hover{background:#0d665f}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none;font-weight:600}
+  .note{font-size:13px;color:var(--muted)}
+  .shots{margin:34px 0 10px;display:grid;grid-template-columns:1fr;gap:16px}
+  .shot{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+  .shot img{width:100%;display:block}
+  .shot figcaption{font-size:13px;color:var(--muted);padding:10px 14px;border-top:1px solid var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:26px 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card b{display:block;font-size:15.5px;margin-bottom:6px}
+  .card p{font-size:13.5px;color:var(--muted)}
+  .demo-line{margin:26px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+    display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .demo-line b{font-size:15.5px}
+  .demo-line .note{margin-top:4px}
+  footer{border-top:1px solid var(--line);margin-top:34px;padding:22px 0 34px;color:var(--muted);font-size:12.5px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  @media(max-width:720px){h1{font-size:29px}.lead{font-size:15.5px}header{padding-top:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="dot">ح</div>
+      <div><b>حضانة</b><span>نظام إدارة الحضانات</span></div>
+    </div>
+    <a class="btn ghost" href="demo.html">تجربة مباشرة</a>
+  </header>
+
+  <section class="hero">
+    <span class="kicker">عرض حي · بيانات تجريبية</span>
+    <h1>كل يوم الحضانة في مكان واحد، وتقرير كل طفل على تليفون ولي الأمر</h1>
+    <p class="lead">أطفال وفصول عمرية، حضور بلمسة واحدة، تقرير يومي لكل طفل (أكل، نوم، تغيير، مزاج) بصفحة خاصة يفتحها ولي الأمر من غير تسجيل دخول، ومدفوعات وإيصالات وتقارير.</p>
+    <div class="cta">
+      <a class="btn" href="demo.html">جرّب النظام الآن</a>
+      <span class="note">يفتح فورًا من غير تسجيل — الدخول التلقائي كمدير</span>
+    </div>
+  </section>
+
+  <div class="grid">
+    <div class="card"><b>تقرير يومي لكل طفل</b><p>الأكل والنوم والتغيير والمزاج، بلمسة واحدة لكل بند، وحفظ اليوم كله مرة واحدة.</p></div>
+    <div class="card"><b>رابط خاص لولي الأمر</b><p>صفحة لكل طفل تعرض آخر الأيام، تفتح من غير كلمة مرور ولا تطبيق.</p></div>
+    <div class="card"><b>حضور ومدفوعات</b><p>حاضر ومتأخر وغائب، تنبيه واتساب للغياب، إيصال لكل دفعة، ومصاريف.</p></div>
+    <div class="card"><b>تقارير وصلاحيات</b><p>تحصيل وحضور ومصاريف برسوم بيانية وتصدير Excel وطباعة، وصلاحيات مدير ومحاسب ومشرفة.</p></div>
+  </div>
+
+  <div class="demo-line">
+    <div>
+      <b>جرّب من غير تحميل</b>
+      <div class="note">عرض تجريبي كامل ببيانات وهمية — 18 طفلًا و3 فصول و72 تقريرًا يوميًا.</div>
+    </div>
+    <a class="btn" href="demo.html">افتح العرض الحي</a>
+  </div>
+
+  <section class="shots">
+    <figure class="shot"><img src="dashboard.png" alt="لوحة تحكم الحضانة"><figcaption>لوحة التحكم: تحصيل الشهر، المتأخرات، حضور اليوم، ونسبة التحصيل</figcaption></figure>
+    <figure class="shot"><img src="daily.png" alt="شاشة التقرير اليومي"><figcaption>التقرير اليومي: أكل، نوم، تغيير، مزاج، وملاحظة لولي الأمر لكل طفل</figcaption></figure>
+    <figure class="shot"><img src="mobile.png" alt="النظام على الموبايل"><figcaption>يعمل على تليفون المشرفة بنفس الشاشات</figcaption></figure>
+  </section>
+
+  <footer>
+    <span>حضانة — نظام إدارة الحضانات · عرض تجريبي</span>
+    <span>كل البيانات في هذا العرض وهمية للتوضيح فقط</span>
+  </footer>
+
+</div>
+</body>
+</html>
