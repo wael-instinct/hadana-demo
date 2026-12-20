@@ -1,4 +1,3 @@
-<!-- BUILD 2026-12-20 0728 -->
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -19,11 +18,11 @@
   unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
 
 :root{
-  --bg:#f7f8fa; --bg2:#ffffff; --panel:#ffffff; --panel-solid:#ffffff; --panel2:#f2f4f7;
-  --line:#e6e8ec; --line2:#d7dae0;
-  --text:#101828; --muted:#667085; --muted-2:#8b93a3;
-  --brand:#0f766e; --brand-2:#0d9488; --brand-soft:#ecfdf5;
-  --ok:#0f9d58; --warn:#b54708; --bad:#b42318;
+  --bg:#F4F6FA; --bg2:#ffffff; --panel:#ffffff; --panel-solid:#ffffff; --panel2:#F4F6FA;
+  --line:#E3E7EF; --line2:#D6DCE8;
+  --text:#0B1220; --muted:#667085; --muted-2:#8B93A3;
+  --brand:#1B3FD8; --brand-2:#0E9C97; --brand-soft:rgba(27,63,216,.07);
+  --ok:#0F7B57; --warn:#B4690E; --bad:#C0322B;
   --accent:var(--brand); --accent2:var(--brand-2);
   --radius:14px; --radius-lg:18px;
   --shadow:0 1px 2px rgba(16,24,40,.05), 0 1px 3px rgba(16,24,40,.06);
@@ -32,11 +31,11 @@
   --glass:none;
 }
 [data-theme="dark"]{
-  --bg:#0b0f14; --bg2:#0f141b; --panel:#111721; --panel-solid:#111721; --panel2:#18202b;
-  --line:#1f2937; --line2:#2b3644;
-  --text:#e9eef6; --muted:#98a2b3; --muted-2:#7d879a;
-  --brand:#2dd4bf; --brand-2:#5eead4; --brand-soft:rgba(45,212,191,.10);
-  --ok:#34d399; --warn:#fbbf24; --bad:#f87171;
+  --bg:#0B1220; --bg2:#0B1220; --panel:rgba(255,255,255,.05); --panel-solid:#131B2C; --panel2:rgba(255,255,255,.07);
+  --line:rgba(255,255,255,.10); --line2:rgba(255,255,255,.16);
+  --text:#FFFFFF; --muted:rgba(255,255,255,.66); --muted-2:rgba(255,255,255,.48);
+  --brand:#1B3FD8; --brand-2:#0E9C97; --brand-soft:rgba(27,63,216,.22);
+  --ok:#3FBF8F; --warn:#E0A24A; --bad:#E4695F;
   --shadow:0 1px 2px rgba(0,0,0,.4);
   --shadow-lg:0 18px 40px -18px rgba(0,0,0,.8);
   --hover:#151c26; --soft:#151c26;
@@ -63,6 +62,8 @@ button{font-family:inherit}
 /* ---------- shell ---------- */
 .app{display:grid;grid-template-columns:256px 1fr;min-height:100vh}
 .sidebar{background:var(--bg2);border-left:1px solid var(--line);padding:20px 14px;position:sticky;top:0;height:100vh;overflow:auto}
+.marzix-mark{background:none;padding:0;line-height:0}
+.marzix-mark svg{display:block;border-radius:12px}
 .brand{display:flex;align-items:center;gap:11px;padding:4px 8px 16px;border-bottom:1px solid var(--line);margin-bottom:14px}
 .brand b{font-size:15.5px;display:block;letter-spacing:-.2px}
 .brand span{font-size:11.5px;color:var(--muted-2)}
@@ -289,7 +290,7 @@ label{display:block;font-size:12.5px;color:var(--muted);margin:0 0 6px;font-weig
   th{background:#f6f7f9 !important}
   .print-head{display:block !important;margin-bottom:16px;border-bottom:2px solid #111;padding-bottom:8px}
   .badge{border-color:#d0d5dd !important;color:#333 !important;background:#f9fafb !important}
-  .chart .line{stroke:#0f766e !important;animation:none;stroke-dashoffset:0}
+  .chart .line{stroke:#0E9C97 !important;animation:none;stroke-dashoffset:0}
   .chart .axis-label{fill:#555 !important}
   .chart .grid-line{stroke:#eceff3 !important}
   .chart .bar{animation:none}
@@ -308,7 +309,7 @@ body.lang-en .quick-row,body.lang-en .att-grid{direction:ltr}
 <body>
 <div id="login" class="login-wrap">
   <form class="login-card" id="login-form">
-    <div class="logo-dot">م</div>
+    <div class="logo-dot marzix-mark"><svg viewBox="0 0 1024 1024" width="44" height="44" aria-hidden="true"><rect width="1024" height="1024" rx="225" fill="#1B3FD8"/><path d="M258.048 842.138V181.862h139.674L512 512l114.278-330.138h139.674v660.276H651.674V461.21L512 740.557 372.326 461.21v380.928z" fill="#fff"/></svg></div>
     <h1>مركز</h1>
     <p>نظام إدارة الحضانة — طلاب، مجموعات، حضور، مدفوعات وتقارير.</p>
     <div class="field"><label>اسم المستخدم</label><input name="username" value="admin" autocomplete="username" required></div>
@@ -322,7 +323,7 @@ body.lang-en .quick-row,body.lang-en .att-grid{direction:ltr}
   <div class="scrim" id="scrim"></div>
   <aside class="sidebar" id="sidebar">
     <div class="brand">
-      <div class="logo-dot" style="margin:0">م</div>
+      <div class="logo-dot marzix-mark" style="margin:0"><svg viewBox="0 0 1024 1024" width="44" height="44" aria-hidden="true"><rect width="1024" height="1024" rx="225" fill="#1B3FD8"/><path d="M258.048 842.138V181.862h139.674L512 512l114.278-330.138h139.674v660.276H651.674V461.21L512 740.557 372.326 461.21v380.928z" fill="#fff"/></svg></div>
       <div><b id="brand-name">سنتر النخبة التعليمي</b><span>نظام إدارة الحضانة</span></div>
     </div>
     <nav class="nav" id="nav">
@@ -1311,7 +1312,7 @@ function lineChart(points, opts = {}) {
   const step = Math.ceil(points.length / 8);
   return `<svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img">
     <defs><linearGradient id="gradA" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0d9488" stop-opacity=".28"/><stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0E9C97" stop-opacity=".28"/><stop offset="100%" stop-color="#0E9C97" stop-opacity="0"/>
     </linearGradient></defs>
     ${ticks.map(t => `<line class="grid-line" x1="${padL}" y1="${y(t)}" x2="${w - padR}" y2="${y(t)}"/>
       <text class="axis-label" x="${padL - 6}" y="${y(t) + 3}" text-anchor="end">${opts.fmt ? opts.fmt(t) : t}</text>`).join('')}
@@ -1330,7 +1331,7 @@ function barChart(points, opts = {}) {
   const y = (v) => padT + innerH - (Number(v) || 0) / max * innerH;
   return `<svg class="chart" viewBox="0 0 ${w} ${h}" role="img">
     <defs><linearGradient id="gradB" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0d9488"/><stop offset="100%" stop-color="#0f766e" stop-opacity=".75"/>
+      <stop offset="0%" stop-color="#0E9C97"/><stop offset="100%" stop-color="#0E9C97" stop-opacity=".72"/>
     </linearGradient></defs>
     ${[0, 0.5, 1].map(t => { const v = Math.round(max * t); return `<line class="grid-line" x1="${padL}" y1="${y(v)}" x2="${w - padR}" y2="${y(v)}"/>
       <text class="axis-label" x="${padL - 6}" y="${y(v) + 3}" text-anchor="end">${opts.fmt ? opts.fmt(v) : v}</text>`; }).join('')}
